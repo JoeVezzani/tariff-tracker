@@ -7,7 +7,7 @@ Pulls from 50M+ social posts per hour across X, Reddit, TikTok, YouTube, Instagr
 ## Quick Start
 
 ```bash
-git clone https://github.com/LunarCrush/tariff-tracker.git
+git clone https://github.com/JoeVezzani/tariff-tracker.git
 cd tariff-tracker
 ```
 
