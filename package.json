@@ -1,0 +1,14 @@
+{
+  "name": "tariff-tracker",
+  "version": "1.0.0",
+  "description": "Track real-time social sentiment around tariffs using LunarCrush API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "compare": "node compare.js",
+    "alert": "node alert.js"
+  },
+  "keywords": ["tariffs", "sentiment", "social-data", "lunarcrush", "api", "crypto", "stocks"],
+  "author": "Joe Vezzani",
+  "license": "MIT"
+}

@@ -1,0 +1,3 @@
+node_modules/
+sentiment_state.json
+.env
